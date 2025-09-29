@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Wiki: Teorías Criminológicas y Conceptos Fundamentales</title>
+  <style>
+    /* Tipografía y espaciado exigidos */
+    :root {
+      --font: "Arial", sans-serif;
+      --base-size: 12pt;
+      --line-h: 1.5;
+      --max-width: 1000px;
+    }
+    html,body{
+      font-family: var(--font);
+      font-size: var(--base-size);
+      line-height: var(--line-h);
+      margin: 0;
+      padding: 0;
+      background:#f7f7f9;
+      color:#111;
+    }
+    .container{
+      max-width: var(--max-width);
+      margin: 24px auto;
+      background: #fff;
+      padding: 24px;
+      border-radius: 8px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+    }
+    header h1{ margin:0 0 6px 0; font-size:22px; }
+    header p { margin:0 0 12px 0; }
+    nav.index {
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+      margin:12px 0 18px;
+    }
+    nav.index a{
+      background:#e9eef8;
+      color:#0a3b7d;
+      padding:6px 10px;
+      border-radius:6px;
+      text-decoration:none;
+      font-size:12px;
+    }
+    section.intro, section.development, section.conclusion{
+      margin-bottom:20px;
+    }
+    .grid {
+      display:grid;
+      grid-template-columns: 1fr 320px;
+      gap:18px;
+      align-items:start;
+    }
+    .main {
+      background:#fff;
+      padding:12px;
+      border-radius:6px;
+      border:1px solid #eef2f7;
+    }
+    .sidebar {
+      background:#fff;
+      padding:12px;
+      border-radius:6px;
+      border:1px solid #eef2f7;
+      height:fit-content;
+    }
+    .concept-list {
+      columns: 2;
+      -webkit-columns:2;
+      -moz-columns:2;
+      gap: 12px;
+    }
+    .concept-card {
+      border-bottom:1px dashed #e6eaf0;
+      padding:8px 0;
+    }
+    .category {
+      margin-top:10px;
+      font-weight:700;
+    }
+    .concept {
+      margin-bottom:18px;
+      padding-bottom:12px;
+    }
+    .concept h3 { margin:0 0 6px 0; }
+    .meta { font-size:11px; color:#555; margin-bottom:8px; }
+    .example { background:#fbfbff; padding:8px; border-left:4px solid #d6e0ff; margin:8px 0; }
+    footer { font-size:12px; color:#333; margin-top:18px; border-top:1px solid #eee; padding-top:12px; }
+    /* Editor & collaboration UI */
+    .editor {
+      border:1px solid #dfe7f3;
+      padding:8px;
+      border-radius:6px;
+      min-height:120px;
+      background:#fcfdff;
+    }
+    .toolbar button {
+      margin-right:6px;
+      padding:6px 8px;
+      border-radius:4px;
+      border:1px solid #d0d7e9;
+      background:#fff;
+      cursor:pointer;
+    }
+    .comments { margin-top:12px; }
+    .comment { border-top:1px solid #eef2f7; padding:8px 0; }
+    .rev-list { font-size:12px; border-top:1px dashed #eee; margin-top:8px; padding-top:8px; }
+    .btn-primary {
+      background:#0a58ca;color:#fff;padding:8px 12px;border-radius:6px;border:none;cursor:pointer;
+    }
+    .small { font-size:11px; color:#666; }
+    a.anchor { text-decoration:none; color:#0a3b7d; }
+    /* Responsive */
+    @media(max-width:920px){
+      .grid{ grid-template-columns: 1fr; }
+      .concept-list { columns:1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container" role="main">
+    <header>
+      <h1>Wiki: Teorías Criminológicas y Conceptos Fundamentales</h1>
+      <p class="small">Unidad 2 — Teorías criminológicas y conceptos fundamentales. Material académico, definiciones, desarrollo y herramientas colaborativas para trabajar en equipo.</p>
+    </header>
+
+    <!-- Índice alfabético -->
+    <nav class="index" aria-label="Índice alfabético de conceptos">
+      <!-- Alphabet quick links -->
+      <a href="#A">A</a>
+      <a href="#B">B</a>
+      <a href="#C">C</a>
+      <a href="#D">D</a>
+      <a href="#E">E</a>
+      <a href="#F">F</a>
+      <a href="#G">G</a>
+      <a href="#H">H</a>
+      <a href="#I">I</a>
+      <a href="#J">J</a>
+      <a href="#K">K</a>
+      <a href="#L">L</a>
+      <a href="#M">M</a>
+      <a href="#N">N</a>
+      <a href="#O">O</a>
+      <a href="#P">P</a>
+      <a href="#Q">Q</a>
+      <a href="#R">R</a>
+      <a href="#S">S</a>
+      <a href="#T">T</a>
+      <a href="#U">U</a>
+      <a href="#V">V</a>
+      <a href="#W">W</a>
+      <a href="#X">X</a>
+      <a href="#Y">Y</a>
+      <a href="#Z">Z</a>
+    </nav>
+
+    <!-- Intro, Development, Conclusion (each ~1 cuartilla) -->
+    <section class="intro main" id="introduccion">
+      <h2>Introducción</h2>
+      <p>
+        Esta wiki fue diseñada como recurso integrador para la Unidad 2, <em>“Teorías criminológicas y conceptos fundamentales”</em>. Su propósito es reunir definiciones, desarrollos teóricos, ejemplos prácticos y referencias bibliográficas en un formato organizado y accesible para estudiantes de Derecho y Criminología. La intención es ofrecer una herramienta doble: por un lado, un compendio académico con definiciones precisas y citas; por otro, un espacio colaborativo (editor WYSIWYG, comentarios y registro de revisiones) para que los equipos de trabajo puedan ampliar y mejorar colectivamente los contenidos.
+      </p>
+      <p>
+        En la primera parte se presenta un índice alfabético con las entradas conceptuales más relevantes —Delito, Culpabilidad, Imputabilidad, Pena, Teorías criminológicas (clásicas, positivistas, sociológicas), Victimología, Prevención del delito, Política criminal, entre otras— organizadas por categorías: Derecho Penal, Criminología, Victimología y Conceptos Comunes. Cada entrada incluye: definición clara, desarrollo teórico (relaciones con otros conceptos), ejemplos y referencias para su estudio. Además se proponen herramientas de colaboración para facilitar la edición académica entre pares.
+      </p>
+      <p>
+        Esta introducción cumple la función de contextualizar la wiki: se espera que, al concluir su revisión, el lector no solo conozca la terminología básica y las corrientes teóricas centrales, sino que también sea capaz de establecer relaciones entre teoría y práctica —por ejemplo, vincular teorías del delito con medidas de prevención o con los elementos del proceso penal— y usar las herramientas colaborativas para producir trabajos académicos y análisis de casos.
+      </p>
+    </section>
+
+    <div class="grid">
+      <div class="main">
+
+        <section class="development" id="desarrollo">
+          <h2>Desarrollo: Estructura de la Wiki y páginas de conceptos</h2>
+          <p>
+            La wiki está organizada en una <strong>Página Principal</strong> (esta), y <strong>Páginas de Concepto</strong> enlazadas desde el índice alfabético. La página principal contiene: bienvenida y objetivos, el índice alfabético, la guía de estilo y las normas de colaboración. Cada concepto tiene su propia sección con: definición, desarrollo, ejemplos y bibliografía. Las categorías ayudan a agrupar temas: Derecho Penal, Criminología, Victimología y Conceptos Comunes. Se incluyen subcategorías para una mejor organización (por ejemplo: dentro de Derecho Penal, "Tipos de delitos", "Elementos del delito", "Procedimiento penal").
+          </p>
+          <p>
+            Para la colaboración se propone un editor WYSIWYG básico (área editable), un sistema de comentarios por concepto, historial de revisiones y notificaciones simples (basadas en cambios locales). Estas funcionalidades permiten a los estudiantes editar, debatir y documentar el proceso de co-creación académica.
+          </p>
+          <p>
+            En la siguiente sección se presentan las entradas conceptuales ordenadas alfabéticamente. Cada entrada incluye al final una o varias referencias clave para su consulta y profundización.
+          </p>
+        </section>
+
+        <!-- Concept pages (alphabetical index and content). Each concept has id so index can link -->
+        <section class="main" id="conceptos">
+          <h2>Índice alfabético de definiciones</h2>
+          <div class="concept-list" aria-label="Lista de conceptos">
+            <!-- Alphabetically ordered by first letter of headword -->
+            <div class="concept-card"><a class="anchor" href="#Culpabilidad">Culpabilidad</a></div>
+            <div class="concept-card"><a class="anchor" href="#Criminologia">Criminología</a></div>
+            <div class="concept-card"><a class="anchor" href="#Delito">Delito</a></div>
+            <div class="concept-card"><a class="anchor" href="#Imputabilidad">Imputabilidad</a></div>
+            <div class="concept-card"><a class="anchor" href="#Justicia">Justicia</a></div>
+            <div class="concept-card"><a class="anchor" href="#Ley">Ley</a></div>
+            <div class="concept-card"><a class="anchor" href="#Pena">Pena</a></div>
+            <div class="concept-card"><a class="anchor" href="#PoliticaCriminal">Política Criminal</a></div>
+            <div class="concept-card"><a class="anchor" href="#PrevencionDelDelito">Prevención del delito</a></div>
+            <div class="concept-card"><a class="anchor" href="#TeoriasClasicayPositivista">Teorías (Clásicas / Positivistas)</a></div>
+            <div class="concept-card"><a class="anchor" href="#Victimologia">Victimología</a></div>
+            <div class="concept-card"><a class="anchor" href="#Seguridad">Seguridad</a></div>
+            <div class="concept-card"><a class="anchor" href="#ProcedimientoPenal">Procedimiento penal</a></div>
+            <div class="concept-card"><a class="anchor" href="#TiposDeDelitos">Tipos de delitos</a></div>
+            <div class="concept-card"><a class="anchor" href="#TeoriaEtiquetado">Teoría del etiquetado</a></div>
+            <div class="concept-card"><a class="anchor" href="#TeoriaAnomia">Teoría de la anomia / strain</a></div>
+          </div>
+        </section>
+
+        <!-- ----- Concept sections ----- -->
+        <article class="concept" id="Criminologia" aria-labelledby="Criminologia">
+          <h3 id="Criminologia">Criminología</h3>
+          <div class="meta">Categoría: Criminología</div>
+          <p><strong>Definición:</strong> La criminología es la ciencia social interdisciplinaria que estudia el crimen, el delincuente, la víctima y el control social de la criminalidad; analiza causas, manifestaciones, consecuencias y respuestas sociales al fenómeno delictivo. :contentReference[oaicite:1]{index=1}</p>
+          <p><strong>Desarrollo:</strong> La criminología combina teorías sociológicas, psicológicas, biológicas y jurídicopenales para explicar por qué se cometen delitos y cómo deben diseñarse políticas de prevención y sanción. Se vincula estrechamente con el Derecho Penal (normas y sanciones) y con la Política Criminal (medidas públicas para prevenir y controlar la criminalidad).</p>
+          <div class="example"><strong>Ejemplo:</strong> Estudios empíricos que relacionan factores socioeconómicos con tasas de delincuencia urbana y que proponen intervenciones comunitarias para reducir la incidencia delictiva.</div>
+          <p class="small"><strong>Bibliografía:</strong> Introducciones a la criminología y literatura académica general. :contentReference[oaicite:2]{index=2}</p>
+        </article>
+
+        <article class="concept" id="Delito">
+          <h3 id="Delito">Delito</h3>
+          <div class="meta">Categoría: Derecho Penal</div>
+          <p><strong>Definición:</strong> Acto u omisión típicos, antijurídicos y culpables, sancionados con una pena por el ordenamiento penal. En algunos sistemas se destaca la necesidad de tipicidad, antijuridicidad y culpabilidad como elementos constitutivos.</p>
+          <p><strong>Desarrollo:</strong> El delito se analiza desde elementos objetivos (conducta típica) y subjetivos (culpabilidad). En la práctica jurídica, la tipificación permite al juez evaluar la adecuación de la conducta a la norma; el proceso penal determina responsabilidad y la imposición de sanciones conforme a las garantías procesales.</p>
+          <div class="example"><strong>Ejemplo:</strong> Homicidio (delito contra la vida), robo (delito contra el patrimonio). Los tipos penales varían por jurisdicción y por atenuantes/aggravantes.</div>
+          <p class="small"><strong>Bibliografía:</strong> Manuales de Derecho Penal comparado y códigos nacionales.</p>
+        </article>
+
+        <article class="concept" id="Culpabilidad">
+          <h3 id="Culpabilidad">Culpabilidad</h3>
+          <div class="meta">Categoría: Derecho Penal</div>
+          <p><strong>Definición:</strong> La culpabilidad es el juicio que valora la imputabilidad, la conciencia de ilicitud y la exigibilidad de conducta distinta; es la base para reprochar moral y jurídicamente la conducta del autor.</p>
+          <p><strong>Desarrollo:</strong> Tradicionalmente la culpabilidad se compone de tres elementos: imputabilidad, conciencia de antijuridicidad y exigibilidad de una conducta diferente (potestas). La culpabilidad diferencia al autor punible del inimputable y permite modular la pena conforme a la responsabilidad individual.</p>
+          <div class="example"><strong>Ejemplo:</strong> Un sujeto que actúa bajo perturbación mental grave puede ser declarado inimputable, lo que afecta la valoración de la culpabilidad y la aplicación de medidas de seguridad en lugar de pena.</div>
+          <p class="small"><strong>Bibliografía:</strong> Textos de dogmática penal y jurisprudencia.</p>
+        </article>
+
+        <article class="concept" id="Imputabilidad">
+          <h3 id="Imputabilidad">Imputabilidad</h3>
+          <div class="meta">Categoría: Derecho Penal / Criminología</div>
+          <p><strong>Definición:</strong> La imputabilidad es la aptitud psíquica y volitiva de una persona para comprender la ilicitud de su conducta y para actuar conforme a esa comprensión; determina si el autor puede ser legalmente responsabilizado por un delito. :contentReference[oaicite:3]{index=3}</p>
+          <p><strong>Desarrollo:</strong> La imputabilidad se distingue de la inimputabilidad (cuando falta la capacidad de culpabilidad). En sistemas penales, la valoración de la imputabilidad implica evaluación psiquiátrica y peritajes; es decisiva para aplicar pena o medidas de seguridad. En la doctrina y práctica mexicana y latinoamericana se discute la relación entre imputabilidad y avances neurocientíficos. :contentReference[oaicite:4]{index=4}</p>
+          <div class="example"><strong>Ejemplo:</strong> Enjuiciamiento de una persona con trastorno mental severo: el tribunal puede dictaminar inimputabilidad y ordenar tratamiento psiquiátrico en vez de pena privativa.</div>
+          <p class="small"><strong>Bibliografía:</strong> Estudios psiquiátricos-forenses y doctrina penal. :contentReference[oaicite:5]{index=5}</p>
+        </article>
+
+        <article class="concept" id="Pena">
+          <h3 id="Pena">Pena</h3>
+          <div class="meta">Categoría: Derecho Penal</div>
+          <p><strong>Definición:</strong> Sanción impuesta por el Estado a quien comete un delito; puede ser privativa de libertad, pecuniaria, de trabajo, restrictiva de derechos, entre otras.</p>
+          <p><strong>Desarrollo:</strong> La pena tiene fines retributivos, preventivos, resocializadores y de protección social. En la política criminal contemporánea se debate el equilibrio entre castigo y rehabilitación, así como la eficacia de penas privativas frente a medidas alternativas.</p>
+          <div class="example"><strong>Ejemplo:</strong> Sentencia con pena de prisión y medidas de reinserción (programas educativos) para reducir la reincidencia.</div>
+        </article>
+
+        <article class="concept" id="TiposDeDelitos">
+          <h3 id="Tipos de delitos">Tipos de delitos</h3>
+          <div class="meta">Categoría: Derecho Penal</div>
+          <p><strong>Definición / clasificación:</strong> Los delitos suelen agruparse por bienes jurídicos protegidos: contra la vida (homicidio), contra la integridad corporal (lesiones), contra el patrimonio (robo, hurto), contra la libertad sexual (delitos sexuales), delitos contra la administración pública, delincuencia organizada, cibercrimen, etc.</p>
+          <p><strong>Desarrollo:</strong> La clasificación permite políticas diferenciadas según la gravedad, la afectación social y la modalidad delictiva. Las respuestas penales y preventivas se ajustan según el tipo de delito —por ejemplo, prevención situacional para hurtos en tiendas y programas sociales para delitos juveniles.</p>
+        </article>
+
+        <article class="concept" id="ProcedimientoPenal">
+          <h3 id="Procedimiento penal">Procedimiento penal</h3>
+          <div class="meta">Categoría: Derecho Procesal Penal</div>
+          <p><strong>Definición:</strong> Conjunto de actos procesales regulados por la ley para investigar, enjuiciar y resolver sobre la responsabilidad penal de una persona, respetando garantías constitucionales y procesales.</p>
+          <p><strong>Desarrollo:</strong> Incluye etapas de investigación, acusación, juicio y ejecución de la sentencia; los modelos (inquisitivo, acusatorio, mixto) definen roles del fiscal, juez y defensa. Las reformas procesales buscan mayor transparencia, celeridad y garantías de defensa.</p>
+        </article>
+
+        <article class="concept" id="TeoriasClasicayPositivista">
+          <h3 id="Teorías criminológicas (Clásicas / Positivistas)"></h3>
+          <div class="meta">Categoría: Criminología / Teoría</div>
+          <p><strong>Teoría clásica:</strong> Centrada en la libertad y racionalidad del individuo; sostiene que la conducta delictiva se elige mediante un cálculo de costos y beneficios y que la pena debe ser proporcional y disuasoria. Sus representantes incluyen a Beccaria y Bentham.</p>
+          <p><strong>Teoría positivista:</strong> Postula que el comportamiento delictivo tiene causas científicas (biológicas, psicológicas, sociales) y que la responsabilidad penal debe considerarlas para individualizar medidas. En el siglo XIX, Cesare Lombroso propuso explicaciones biológicas (teoría del "criminal nato"), aunque hoy dichas tesis críticas han sido superadas y revisadas con enfoques multidisciplinarios. :contentReference[oaicite:6]{index=6}</p>
+          <div class="example"><strong>Ejemplo:</strong> Programas de prevención que combinan medidas situacionales (teoría clásica aplicada) y atención a factores de riesgo social (enfoque positivista/social).</div>
+          <p class="small"><strong>Bibliografía:</strong> Historia de la criminología y análisis crítico de Lombroso y la escuela positivista. :contentReference[oaicite:7]{index=7}</p>
+        </article>
+
+        <article class="concept" id="TeoriaAnomia">
+          <h3 id="TeoriaAnomia">Teoría de la anomia / strain</h3>
+          <div class="meta">Categoría: Criminología / Sociología</div>
+          <p><strong>Definición:</strong> En términos generales, la teoría de la anomia (Merton y desarrollos posteriores) explica la delincuencia como resultado de una desproporción entre metas culturales ampliamente reconocidas y los medios legítimos disponibles para lograrlas.</p>
+          <p><strong>Desarrollo:</strong> En contextos con alta desigualdad social o exclusión, la presión por alcanzar metas culturales puede generar conductas desviadas o delictivas. Las políticas de reducción de desigualdad y acceso a oportunidades son respuestas habituales.</p>
+        </article>
+
+        <article class="concept" id="TeoriaEtiquetado">
+          <h3 id="TeoriaEtiquetado">Teoría del etiquetado</h3>
+          <div class="meta">Categoría: Criminología / Sociología</div>
+          <p><strong>Definición:</strong> Sostiene que la reacción social y el etiquetado (labeling) pueden producir o intensificar la conducta desviada: la estigmatización puede convertir a una persona en "delincuente" y aumentar la probabilidad de conducta futura.</p>
+          <p><strong>Desarrollo:</strong> En la práctica penal, la teoría del etiquetado llama a políticas menos estigmatizantes, medidas restaurativas y mecanismos que eviten la marginalización del infractor.</p>
+        </article>
+
+        <article class="concept" id="Victimologia">
+          <h3 id="Victimologia">Victimología</h3>
+          <div class="meta">Categoría: Victimología</div>
+          <p><strong>Definición:</strong> La victimología es la rama de la criminología que estudia a la víctima y la relación victimario–víctima, los procesos de victimización, sus consecuencias y mecanismos de reparación. Se desarrolló desde mediados del siglo XX y aborda factores que contribuyen a la victimización y a la atención de víctimas. :contentReference[oaicite:8]{index=8}</p>
+          <p><strong>Desarrollo:</strong> Examina tipologías de víctimas, factores de vulnerabilidad, derechos de las víctimas en el proceso penal y políticas públicas de asistencia y reparación. Vincula prevención del delito con medidas de protección y reparación.</p>
+          <div class="example"><strong>Ejemplo:</strong> Programas de apoyo psicológico y jurídico para víctimas de violencia sexual y protocolos de atención integral.</div>
+          <p class="small"><strong>Bibliografía:</strong> Materiales de organismos internacionales y manuales especializados. :contentReference[oaicite:9]{index=9}</p>
+        </article>
+
+        <article class="concept" id="PrevencionDelDelito">
+          <h3 id="Prevencion del delito">Prevención del delito</h3>
+          <div class="meta">Categoría: Política criminal / Prevención</div>
+          <p><strong>Definición:</strong> Conjunto de políticas, programas y medidas destinadas a reducir la incidencia delictiva y la victimización, actuando sobre factores de riesgo, oportunidad y entorno social. Incluye prevención primaria, secundaria y terciaria, así como prevención situacional. :contentReference[oaicite:10]{index=10}</p>
+          <p><strong>Desarrollo:</strong> La prevención puede enfocarse en: causas estructurales (programas sociales), factores individuales (intervenciones educativas), o situaciones y oportunidades (prevención situacional). Las estrategias eficaces suelen combinar enfoques y evaluar resultados empíricos.</p>
+          <div class="example"><strong>Ejemplo:</strong> Mejora del alumbrado público y diseño urbano para reducir hurtos nocturnos; programas de reinserción para disminuir reincidencia.</div>
+        </article>
+
+        <article class="concept" id="PoliticaCriminal">
+          <h3 id="Politica Criminal">Política criminal</h3>
+          <div class="meta">Categoría: Política pública</div>
+          <p><strong>Definición:</strong> Conjunto de decisiones y acciones del Estado destinadas a prevenir, controlar y responder al delito, incluyendo legislación, reformas penales, programas de prevención y políticas de reinserción. :contentReference[oaicite:11]{index=11}</p>
+          <p><strong>Desarrollo:</strong> La política criminal articula objetivos (reducción del delito, protección de derechos), instrumentos (ley penal, programas sociales, políticas policiales) y evaluación de resultados. Debe equilibrar derechos humanos y eficacia.</p>
+        </article>
+
+        <article class="concept" id="Justicia">
+          <h3 id="Justicia">Justicia</h3>
+          <div class="meta">Categoría: Conceptos comunes</div>
+          <p><strong>Definición:</strong> Principio normativo que exige la asignación adecuada de beneficios y cargas y la reparación de agravios conforme a criterios legales y éticos. En el ámbito penal, la justicia combina la sanción acorde al delito con las garantías procesales y la protección de víctimas.</p>
+        </article>
+
+        <article class="concept" id="Seguridad">
+          <h3 id="Seguridad">Seguridad</h3>
+          <div class="meta">Categoría: Conceptos comunes</div>
+          <p><strong>Definición:</strong> Condición social y jurídica en la que las personas experimentan protección frente a riesgos, incluidos los delitos; implica tanto seguridad pública (policía, justicia) como seguridad humana (protección integral).</p>
+        </article>
+
+        <article class="concept" id="Ley">
+          <h3 id="Ley">Ley</h3>
+          <div class="meta">Categoría: Conceptos comunes / Derecho</div>
+          <p><strong>Definición:</strong> Norma jurídica general y obligatoria dictada por la autoridad competente; en derecho penal, las leyes tipifican conductas punibles y establecen sanciones y procedimientos.</p>
+        </article>
+
+        <!-- Collaboration tools UI -->
+        <section class="sidebar" id="colaboracion" aria-labelledby="colabTitle">
+          <h3 id="colabTitle">Herramientas de colaboración</h3>
+
+          <div>
+            <div class="small">Editor WYSIWYG (prueba):</div>
+            <div class="toolbar small" style="margin:6px 0;">
+              <button onclick="execCmd('bold')"><b>B</b></button>
+              <button onclick="execCmd('italic')"><i>I</i></button>
+              <button onclick="execCmd('insertUnorderedList')">• Lista</button>
+              <button onclick="execCmd('createLink')">🔗 Enlace</button>
+              <button onclick="saveDraft()">Guardar borrador</button>
+            </div>
+            <div id="editor" class="editor" contenteditable="true" aria-label="Editor de la wiki">
+              <p>Escribe aquí un borrador para una entrada, por ejemplo: / Delito: propuesta de redacción ...</p>
+            </div>
+            <div style="margin-top:8px;">
+              <button class="btn-primary" onclick="publish()">Publicar (simulado)</button>
+            </div>
+            <div class="small rev-list" id="revisions">Historial: (vacío)</div>
+          </div>
+
+          <hr style="margin:12px 0;"/>
+
+          <div>
+            <h4 style="margin:6px 0;">Comentarios por sección</h4>
+            <div id="commentBox">
+              <textarea id="commentText" rows="3" style="width:100%; font-family:var(--font); font-size:12pt;" placeholder="Añadir comentario (especifica la sección)..."></textarea>
+              <button style="margin-top:6px;" onclick="addComment()">Agregar comentario</button>
+            </div>
+            <div id="comments" class="comments" aria-live="polite"></div>
+          </div>
+
+          <hr style="margin:12px 0;"/>
+
+          <div>
+            <h4 style="margin:6px 0;">Notificaciones</h4>
+            <div class="small">Las notificaciones se emulan localmente; los cambios guardados generan avisos para el usuario en este equipo.</div>
+            <div style="margin-top:8px;"><button onclick="notifyExample()">Probar notificación</button></div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <!-- Conclusion (≈1 cuartilla) -->
+    <section class="conclusion main" id="conclusion">
+      <h2>Conclusiones</h2>
+      <p>
+        Tras revisar esta wiki, el público debe entender que el estudio del delito y las respuestas sociales son multidimensionales: el Derecho Penal ofrece las reglas y las sanciones, mientras que la Criminología aporta explicaciones científicas sobre causales, factores de riesgo y estrategias de prevención. La victimología complementa la perspectiva al centrar la atención en las víctimas y en su reparación. Las teorías clásicas y positivistas representan puntos de partida histórico-teóricos que permiten comprender dos orientaciones: la primera subraya la responsabilidad y la racionalidad individual; la segunda busca causas científicas y particulares del delito para individualizar respuestas.
+      </p>
+      <p>
+        Es esencial que quien consulte la wiki internalice la distinción entre: (i) la tipificación normativa del delito y el procedimiento penal (cómo castiga el Estado), y (ii) los determinantes sociales y personales del delito (cómo y por qué ocurre). A partir de allí, las políticas criminales y de prevención deben diseñarse con evidencia empírica, protección de derechos humanos y evaluación constante para evitar efectos adversos como la estigmatización o la criminalización excesiva de grupos vulnerables.
+      </p>
+      <p>
+        Finalmente, esta wiki busca promover una práctica académica colaborativa: uso de borradores, discusión entre pares y registro de revisiones ayudan a formar criterios críticos y capacidades para vincular teoría, derecho y políticas públicas. El conocimiento debe traducirse en intervenciones responsables que reduzcan la victimización, reparen daños y promuevan justicia y seguridad bajo el marco del Estado de derecho.
+      </p>
+    </section>
+
+    <!-- Bibliography -->
+    <footer>
+      <h3>Bibliografía y recursos consultados (selección en formato APA simplificado)</h3>
+      <ol>
+        <li>Criminología. Wikipedia. Recuperado como fuente de referencia general sobre definiciones y objetos de estudio. :contentReference[oaicite:12]{index=12}</li>
+        <li>UNODC. Victimología y prevención del delito. Recursos educativos y módulos sobre víctimas y prevención. :contentReference[oaicite:13]{index=13}</li>
+        <li>Scielo / Hernández Arguedas, F. (2015). Imputabilidad e inimputabilidad — análisis doctrinal y forense. (Artículo académico). :contentReference[oaicite:14]{index=14}</li>
+        <li>Documentos sobre Cesare Lombroso y la escuela positivista (análisis histórico-crítico). :contentReference[oaicite:15]{index=15}</li>
+        <li>Recursos adicionales sobre prevención del delito y clasificación de tipos delictivos (artículos y entradas técnicas). :contentReference[oaicite:16]{index=16}</li>
+      </ol>
+      <p class="small">Observación: las citas arriba referidas corresponden a recursos en línea consultados para la confección de definiciones y explicaciones. Para trabajos académicos se recomienda citar ediciones impresas y artículos científicos específicos conforme a APA7.</p>
+    </footer>
+  </div>
+
+  <script>
+    /* COLLABORATION TOOL JAVASCRIPT
+       - Editor: utiliza document.execCommand (compatibilidad básica) para acciones simples.
+       - Guardado de borradores y revisiones en localStorage (simulado).
+       - Comentarios sencillos guardados en localStorage por persistencia.
+       - Notificaciones básicas con alert (simuladas).
+       Nota: en un entorno real se integraría backend y control de accesos.
+    */
+
+    const editor = document.getElementById('editor');
+    const revisionsEl = document.getElementById('revisions');
+    const commentsEl = document.getElementById('comments');
+
+    function execCmd(cmd) {
+      if (cmd === 'createLink') {
+        const url = prompt('Inserta URL (con https://):','https://');
+        if (url) document.execCommand('createLink', false, url);
+      } else {
+        document.execCommand(cmd, false, null);
+      }
+    }
+
+    function saveDraft() {
+      const content = editor.innerHTML;
+      const draft = {
+        content,
+        timestamp: new Date().toISOString()
+      };
+      let revisions = JSON.parse(localStorage.getItem('wiki_revisions') || '[]');
+      revisions.unshift(draft);
+      // Mantener máximo 20
+      revisions = revisions.slice(0,20);
+      localStorage.setItem('wiki_revisions', JSON.stringify(revisions));
+      renderRevisions();
+      alert('Borrador guardado localmente.');
+    }
+
+    function renderRevisions() {
+      const revisions = JSON.parse(localStorage.getItem('wiki_revisions') || '[]');
+      if (!revisions.length) {
+        revisionsEl.textContent = 'Historial: (vacío)';
+        return;
+      }
+      revisionsEl.innerHTML = '<strong>Historial (local):</strong><ol>' + revisions.map((r, idx) =>
+        `<li><span class="small">${new Date(r.timestamp).toLocaleString()}</span>
+          <button onclick="restoreRevision(${idx})" style="margin-left:8px;">Restaurar</button>
+        </li>`).join('') + '</ol>';
+    }
+
+    function restoreRevision(idx) {
+      const revisions = JSON.parse(localStorage.getItem('wiki_revisions') || '[]');
+      if (revisions && revisions[idx]) {
+        editor.innerHTML = revisions[idx].content;
+        alert('Revisión restaurada (local).');
+      }
+    }
+
+    function publish() {
+      // Simulación de "publicación" local: guarda en localStorage como último publicado
+      const pub = {
+        content: editor.innerHTML,
+        timestamp: new Date().toISOString()
+      };
+      localStorage.setItem('wiki_publicado', JSON.stringify(pub));
+      // also add to revisions
+      saveDraft();
+      alert('Contenido publicado localmente (simulado).');
+    }
+
+    // Comments
+    function addComment(){
+      const text = document.getElementById('commentText').value.trim();
+      if (!text) { alert('Escribe un comentario.'); return; }
+      const comments = JSON.parse(localStorage.getItem('wiki_comments') || '[]');
+      const com = { text, timestamp: new Date().toISOString() };
+      comments.unshift(com);
+      localStorage.setItem('wiki_comments', JSON.stringify(comments));
+      document.getElementById('commentText').value = '';
+      renderComments();
+    }
+
+    function renderComments(){
+      const comments = JSON.parse(localStorage.getItem('wiki_comments') || '[]');
+      if (!comments.length) { commentsEl.innerHTML = '<div class="small">Sin comentarios.</div>'; return; }
+      commentsEl.innerHTML = comments.map(c =>
+        `<div class="comment"><div class="small">${new Date(c.timestamp).toLocaleString()}</div><div>${escapeHtml(c.text)}</div></div>`
+      ).join('');
+    }
+
+    function notifyExample() {
+      const lastRev = JSON.parse(localStorage.getItem('wiki_revisions') || '[]')[0];
+      if (lastRev) {
+        alert('Notificación: nueva revisión guardada el ' + new Date(lastRev.timestamp).toLocaleString());
+      } else {
+        alert('Notificación: no hay revisiones guardadas aún.');
+      }
+    }
+
+    function escapeHtml(str) {
+      return str.replace(/[&<>"']/g, function(m) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]; });
+    }
+
+    // Inicializar vista
+    renderRevisions();
+    renderComments();
+
+    // Accessibility: enable keyboard save (Ctrl+S)
+    document.addEventListener('keydown', function(e){
+      if ((e.ctrlKey || e.metaKey) && e.key === 's') {
+        e.preventDefault();
+        saveDraft();
+      }
+    });
+
+    // Onload: focus on editor
+    window.addEventListener('load', () => editor.focus());
+  </script>
+</body>
+</html>
